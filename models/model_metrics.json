@@ -1,0 +1,34 @@
+[
+  {
+    "Model": "Linear Regression",
+    "MAE": 21.235,
+    "RMSE": 31.352,
+    "R2": 0.9989,
+    "Uses_Scaler": true,
+    "Is_Best": true
+  },
+  {
+    "Model": "Ridge Regression",
+    "MAE": 22.99,
+    "RMSE": 33.542,
+    "R2": 0.9988,
+    "Uses_Scaler": true,
+    "Is_Best": false
+  },
+  {
+    "Model": "Random Forest",
+    "MAE": 28.771,
+    "RMSE": 42.836,
+    "R2": 0.998,
+    "Uses_Scaler": false,
+    "Is_Best": false
+  },
+  {
+    "Model": "Gradient Boosting",
+    "MAE": 31.078,
+    "RMSE": 45.171,
+    "R2": 0.9978,
+    "Uses_Scaler": false,
+    "Is_Best": false
+  }
+]
